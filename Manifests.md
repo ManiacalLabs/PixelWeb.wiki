@@ -86,7 +86,7 @@ Custom controllers or controller pre-configs can specify any [control_type](#con
 Tool-tip detail information to show in PixelWeb UI.
 
 ## params
-***
+
 Contains a list of dictionaries, each of which specify a control to be shown in the PixelWeb UI. Each parameter requires *id* and *label* entries, the rest are optional. The available parameter entries are:
 
 #### id
@@ -105,8 +105,7 @@ Default value used by the parameter.
 Tool-tip pop-up text to display when hovering over the parameter in the PixelWeb UI.
 
 
-## Parameter Types
-***
+# Parameter Types
 
 Below are the valid parameter [type](#type) values and details on any associated entries that can be added to the parameter dictionary to control its use.
 
