@@ -105,7 +105,7 @@ Default value used by the parameter.
 Tool-tip pop-up text to display when hovering over the parameter in the PixelWeb UI.
 
 
-# Parameter Types
+## Parameter Types
 ***
 
 Below are the valid parameter [type](#type) values and details on any associated entries that can be added to the parameter dictionary to control its use.
