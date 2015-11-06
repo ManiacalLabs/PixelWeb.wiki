@@ -59,7 +59,7 @@ Note that ```pixelweb_genmanifest``` can only infer default value or value data-
 Controllers, drivers, and presets currently have no automatic generation tool, but can be created manually without too much work. For examples of controller and driver MANIFEST entries, you can view the entries currently used in BiblioPixel (at the end of the file):
 
 -  [LEDStrip and LEDMatrix](https://github.com/ManiacalLabs/BiblioPixel/blob/master/bibliopixel/led.py)
-- [DriverSerial](https://github.com/ManiacalLabs/BiblioPixel/blob/master/bibliopixel/led.py)
+- [DriverSerial](https://github.com/ManiacalLabs/BiblioPixel/blob/master/bibliopixel/drivers/serial_driver.py)
 
 
 
