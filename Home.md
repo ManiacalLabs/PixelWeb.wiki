@@ -11,6 +11,16 @@ Installing PixelWeb is easy:
 sudo pip install PixelWeb
 ```
 
+*Note: If you see an error like this:
+
+`  Could not find a version that satisfies the requirement PixelWeb (from versions: 1.0b1, 1.0b2, 1.0b3, 1.0b4, 1.0b6, 1.0b7)`
+
+Your pip installation may need to be upgraded. Run:
+
+`sudo pip install pip --upgrade`
+
+Then, retry the PixelWeb install above.
+
 Once the install is complete run the following command:
 ```
 sudo run-pixelweb
