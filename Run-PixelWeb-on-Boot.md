@@ -13,6 +13,8 @@ This will open the root cron file. Enter the following line at the end:
 
 ```@reboot``` tells cron to run the scrip on every boot. ``` > /tmp/pixelweb.log``` places the server output in /tmp/pixelweb.log so that you can watch the output, as the process runs in the background.
 
+The file is being edited in vi, so to save and exit pres ```<esc>```, followed by ```:wq```, and finally ```<enter>```.
+
 Reboot your machine and pixelweb will automatically start. To view the log, run the following command:
 
 ```tail -F /tmp/pixelweb.log```
